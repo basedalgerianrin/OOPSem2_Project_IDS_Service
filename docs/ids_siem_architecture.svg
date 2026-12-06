@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" font-family="Segoe UI, UI, Lato, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94A3B8"/></marker></defs><rect width="1600" height="960" fill="#0F172A"/><text x="60" y="70" fill="#F1F5F9" font-size="34" font-weight="700">Java IDS/SIEM: deployed architecture</text>
+<text x="60" y="104" fill="#94A3B8" font-size="19">Intrusion detection microservice running beside a small business web app (production since July 2026)</text>
+<rect x="60" y="200" width="250" height="110" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<rect x="60" y="200" width="5" height="110" rx="2" fill="#60A5FA"/>
+<text x="82" y="240" fill="#F1F5F9" font-size="22" font-weight="700">Visitors</text>
+<text x="82" y="274" fill="#94A3B8" font-size="16">Login form on the site</text>
+<rect x="60" y="560" width="250" height="110" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<rect x="60" y="560" width="5" height="110" rx="2" fill="#60A5FA"/>
+<text x="82" y="600" fill="#F1F5F9" font-size="22" font-weight="700">Site owner</text>
+<text x="82" y="634" fill="#94A3B8" font-size="16">Admin dashboard,</text>
+<text x="82" y="658" fill="#94A3B8" font-size="16">Security tab</text>
+<rect x="390" y="330" width="220" height="200" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<rect x="390" y="330" width="5" height="200" rx="2" fill="#F59E0B"/>
+<text x="412" y="370" fill="#F1F5F9" font-size="22" font-weight="700">Cloudflare</text>
+<text x="412" y="404" fill="#94A3B8" font-size="16">Proxy and TLS</text>
+<text x="412" y="428" fill="#94A3B8" font-size="16">Only path in from</text>
+<text x="412" y="452" fill="#94A3B8" font-size="16">the internet</text>
+<rect x="670" y="140" width="890" height="640" rx="14" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="10 8"/><text x="690" y="172" fill="#94A3B8" font-size="17" font-family="Mono">Hetzner VPS · private Docker network</text>
+<rect x="710" y="200" width="320" height="260" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<rect x="710" y="200" width="5" height="260" rx="2" fill="#34D399"/>
+<text x="732" y="240" fill="#F1F5F9" font-size="22" font-weight="700">Web app</text>
+<text x="732" y="274" fill="#94A3B8" font-size="16">Python · FastAPI</text>
+<text x="732" y="298" fill="#94A3B8" font-size="16">Records every login attempt:</text>
+<text x="732" y="322" fill="#94A3B8" font-size="16">user, result, IP, time</text>
+<text x="732" y="346" fill="#94A3B8" font-size="16">Never stores passwords</text>
+<text x="732" y="370" fill="#94A3B8" font-size="16" font-family="Mono">/api/attempts  (token)</text>
+<text x="732" y="394" fill="#94A3B8" font-size="16" font-family="Mono">/api/security/* (owner)</text>
+<rect x="710" y="600" width="320" height="120" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<rect x="710" y="600" width="5" height="120" rx="2" fill="#34D399"/>
+<text x="732" y="640" fill="#F1F5F9" font-size="22" font-weight="700">SQLite</text>
+<text x="732" y="674" fill="#94A3B8" font-size="16" font-family="Mono">login_attempts table</text>
+<rect x="1210" y="200" width="310" height="300" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<rect x="1210" y="200" width="5" height="300" rx="2" fill="#60A5FA"/>
+<text x="1232" y="240" fill="#F1F5F9" font-size="22" font-weight="700">IDS service</text>
+<text x="1232" y="274" fill="#94A3B8" font-size="16">Java 25 · Spring Boot</text>
+<text x="1232" y="298" fill="#94A3B8" font-size="16">Port 8082, internal only</text>
+<text x="1232" y="322" fill="#94A3B8" font-size="16">Brute-force detection</text>
+<text x="1232" y="346" fill="#94A3B8" font-size="16">(MITRE ATT&amp;CK T1110)</text>
+<text x="1232" y="370" fill="#94A3B8" font-size="16">SQL injection in usernames</text>
+<text x="1232" y="394" fill="#94A3B8" font-size="16">(MITRE ATT&amp;CK T1190)</text>
+<text x="1232" y="418" fill="#94A3B8" font-size="16">Severity on each alert</text>
+<rect x="1210" y="600" width="310" height="120" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<rect x="1210" y="600" width="5" height="120" rx="2" fill="#60A5FA"/>
+<text x="1232" y="640" fill="#F1F5F9" font-size="22" font-weight="700">H2 database</text>
+<text x="1232" y="674" fill="#94A3B8" font-size="16" font-family="Mono">alerts table, own volume</text>
+<path d="M310,255 L350,255 L350,390 L388,390" fill="none" stroke="#94A3B8" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M310,615 L350,615 L350,470 L388,470" fill="none" stroke="#94A3B8" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M610,430 L708,430" fill="none" stroke="#94A3B8" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M870,460 L870,598" fill="none" stroke="#94A3B8" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M1208,270 L1032,270" fill="none" stroke="#94A3B8" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M1032,400 L1208,400" fill="none" stroke="#94A3B8" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M1365,500 L1365,598" fill="none" stroke="#94A3B8" stroke-width="2.5" marker-end="url(#ah)"/>
+<circle cx="660" cy="430" r="15" fill="#60A5FA"/><text x="660" y="436" text-anchor="middle" fill="#0F172A" font-size="17" font-weight="700">1</text>
+<circle cx="870" cy="530" r="15" fill="#60A5FA"/><text x="870" y="536" text-anchor="middle" fill="#0F172A" font-size="17" font-weight="700">2</text>
+<circle cx="1120" cy="270" r="15" fill="#60A5FA"/><text x="1120" y="276" text-anchor="middle" fill="#0F172A" font-size="17" font-weight="700">3</text>
+<circle cx="1365" cy="550" r="15" fill="#60A5FA"/><text x="1365" y="556" text-anchor="middle" fill="#0F172A" font-size="17" font-weight="700">4</text>
+<circle cx="1120" cy="400" r="15" fill="#60A5FA"/><text x="1120" y="406" text-anchor="middle" fill="#0F172A" font-size="17" font-weight="700">5</text>
+<text x="60" y="830" fill="#94A3B8" font-size="17">1  A login attempt reaches the app through Cloudflare.</text>
+<text x="60" y="856" fill="#94A3B8" font-size="17">2  The app records the attempt. Passwords are never logged.</text>
+<text x="60" y="882" fill="#94A3B8" font-size="17">3  The IDS pulls attempts over the private network (OpenFeign client, shared-secret header).</text>
+<text x="60" y="908" fill="#94A3B8" font-size="17">4  Detection rules raise alerts, stored in the IDS&#x27;s own database.</text>
+<text x="60" y="934" fill="#94A3B8" font-size="17">5  The owner&#x27;s Security tab reads alerts through the app; the IDS is never exposed publicly.</text></svg>
